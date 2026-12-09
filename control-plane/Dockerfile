@@ -1,4 +1,4 @@
-FROM ghcr.io/vectorize-io/hindsight-control-plane:0.9.2@sha256:d9bf57083f7cb0a53ee5011bdfde6aae2490dbf5c360d2d1bff10473b45eb112
+FROM ghcr.io/vectorize-io/hindsight-control-plane:0.10.3@sha256:bf436b78e85b0438afda8d2e4b1fce01b9d12f135a742d1cc276b741766f212d
 
 COPY control-plane-start /usr/local/bin/control-plane-start
 USER 1000:1000

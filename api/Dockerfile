@@ -1,4 +1,4 @@
-FROM ghcr.io/vectorize-io/hindsight-api:0.9.2@sha256:7b14a1f4062252992d0176758753615e0a2071d9a269995be007be223ab01812
+FROM ghcr.io/vectorize-io/hindsight-api:0.10.3@sha256:f80f304db313cbc8775acd601fda7d094f5854ebf9bc252d8134eb9276d56b40
 
 COPY hindsight-start /usr/local/bin/hindsight-start
 USER 1000:1000
