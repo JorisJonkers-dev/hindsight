@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/JorisJonkers-dev/hindsight/compare/v1.1.4...v1.1.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update minor and patch dependencies to v0.10.3 ([#51](https://github.com/JorisJonkers-dev/hindsight/issues/51)) ([b8c9f64](https://github.com/JorisJonkers-dev/hindsight/commit/b8c9f64a4c0db70c959107a74595291165368512))
+
 ## [1.1.4](https://github.com/JorisJonkers-dev/hindsight/compare/v1.1.3...v1.1.4) (2026-11-12)
 
 
